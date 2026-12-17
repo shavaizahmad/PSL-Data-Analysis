@@ -22,25 +22,30 @@ Checked missing values with `isnull().sum()`
 Missing values in `extras\_type`, `player\_dismissed`, `dismissal\_kind` and `fielder` are not errors. They mean the event did not happen on that ball, so they were filled with labels (`None`, `Not Out`) instead of being dropped
 Filled missing `player\_of\_match` with `No Result`
 Separated match-level and ball-level data to avoid counting a match hundreds of times
+
 ---
 ❓ Questions Answered
 Teams
 Which team won the most matches?
 Which team has the best win percentage?
 Which teams reached the most finals?
+
 Venues
 Which stadiums hosted the most matches?
 Which venues are high scoring?
+
 Players
 Top run scorers
 Most fours and sixes
 Best strike rates (minimum 300 balls faced)
 Most Player of the Match awards
+
 Match situations
 Average runs per over (powerplay vs death overs)
 Wickets per over
 Most common dismissal types
 Distribution of innings scores
+
 ---
 📊 Visualizations
 Bar and horizontal bar charts (team wins, top venues)
@@ -52,13 +57,13 @@ Boxplots (score by innings)
 Heatmaps (team vs season wins)
 
 🔍** Key Insights**
-> Replace these with your own findings from your results.
 Most successful team: Islamabad United
 Toss impact: Bat first team 43.6% win matches and chasing team 56.1% win matches
 Highest scoring phase: on avg 20th over is highest scorer
 Top run scorer: Babar Azam - 3792 runs
 Most common dismissal: caught - 2399
 ---
+
 🛠️ Tools & Libraries
 Tool	Use
 Python	Core language
